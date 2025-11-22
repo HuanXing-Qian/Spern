@@ -1,0 +1,208 @@
+词性：
+名词（n）：用于表示一个对象
+动词（v）：表示一个动作
+形容词（adj）：修饰名词，和名词一起组成一个名词，即adj(n)=n'
+副词（adv）：修饰动词、形容词与副词与那个词汇组成一个同样词性的词，即adv(adv/adj/v)=adv'/adj'/v'
+关于形容词和副词：
+我们还有等式adj+n=n和adv+adv/adj/v=adv/adj/v，解得adj=adv=0，这表明其不是实在的，而是用于附加的装饰
+
+句型：
+n
+v 
+注意此处，如果回答“你做了什么事？”这个问题，那么其实是回答“事”这个名词。
+v n-t（注意，此处不要允许英语的give sb sth这种v n n结构）
+n v
+n v n-t
+以及我们不允许英语的feather pen的feather修饰pen，因为这是n+n而不是adj+n在我们的语法中，必须用wolp来转化
+任何句子都可以提炼成以上句型，即adj=adv=0，这些都是可以略去的
+阅读任何句子时，都要先把句型提炼出来，然后再挨个附加
+n v n-t
+=n-t v n
+=n n-t v
+=n-t n v
+=v n n-t
+=v n-t v
+只要你处理“就近原则cmp”得当，那么这些都是可以解析正确的
+
+
+连词：nol，oper
+把左右两边结构完全相同的词合并为相同词性的一个词，如：
+bel mama nol chude是bel (mama nol chude)即“漂亮的妈妈与孩子”
+那么nol左右两边是：
+adj n nol n
+nol两边结构不完全相同，左边仅提取n，即合并为了adj n
+bel mama nol aruc chude是(bel mama) nol (aruc chude)即漂亮的妈妈和勤奋的孩子
+那么nol左右两边是：
+adj n nol adj n
+左右两边结构完全相同（连形容词也算上），所以总体直接合并为一个n
+当你想表达“（漂亮的妈妈）和（孩子）”时，我们好像表达不出，我们这时候引入一个单词nabi(adj/adv)来当作占位符，其值为0，这句话就可以凑成adj n nol adj n形式：bel mama nol nabi chude即(bel mama) nol (nabi chude)=(bel mama) nol (chude)
+
+基数词使用方法
+123: apel navel yeta buil qiat，直接连起来即可
+基数词变序数词：-the
+
+名词语法
+代词变复数-ch，如mor-ch是“我们”
+n变宾格: -t，因为很常用所以日常可以用'代替，但是依旧要发音哦
+n表所属-h，如mor-h是“我的”，如果是代指“我的某个物品”，那么用mor-h-nes，-nes意义参见下文的形容词部分。
+n若要表示“具有……的属性”在属性前加wolp，如blotk wolp risk就是“装着水的杯子”
+
+形容词变为名词：-nes 形容词变为副词：-lesy
+cuam-nes：可能性 cuam-lesy：可能
+counaty-nes：上面，上部分 counaty-lesy：向上的
+（mich,rekplia,makilre和counaty等同理）
+chunes-lesy：将要
+chunes-nes：未来
+
+对于toch、vilp这样的都是布尔变量，加上ver只是!x，即“死亡”或者“没有”
+
+用于把后面句子转换为副词修饰前面动词：
+legan，表示伴随，但是不能用“伴随”一概而论，见下面示例
+用于把后面句子转换为形容词修饰前面名词：
+wolp，表示“具有……的属性”，如blotk wolp toch risk-t，杯子具有“有水”的属性，即装有水的杯子
+用于把后面句子转换为名词：
+fin，表示事件，如fin mor dunie-t，就是表示“我喝水这件事”，当其需要加宾格时，对自身加。作用呢？比如，我吃饭在我母亲至家时：Mor kunes legan rensult-t fin-t mor-h maker ver van-t srikts-t. 
+
+我们把他们称作功能算子。
+
+以上三者，均要在后面加宾格，如如果修饰其的是(sb) do (sth-t)，那么就在do上加宾格，如果是sth，那么就在sth上加宾格
+
+都遵守就近原则，且仅提取符合句型的句子，即一个句子只要语法正确那就全部是领土
+
+形容词、副词，都是可以在修饰语前面或后面的，但是同样遵循就近原则，如：Teg volar instru mor-t.，这里，volar最近的名词是teg，所以修饰了teg。
+形容词修饰的是“名词性的”，所以完全可以使用adj adj sth句式，adj sth依旧是名词性，所以adj同样可以修饰其。
+动词其本身也可以是名词，表示这个动作的名字
+虽然允许adj,adv任意顺序，但是仍然是从左到右阅读，以及，如果有两个相同距离可修饰的对象，adv、adj优先修饰其右边的对象，否则修饰距离更近的
+具体来说修饰：
+bool cmp(object object1,object object2){
+    if(dis[object1]!=dis[object2])return dis[object1]<dis[object2];
+    return pos[object1]>pos[object2]	;
+}
+比如n adj v n-t，adj到n的距离dis[n]=0，到n-t的距离dis[n-t]=1，0<1，所以选择n
+renlinp与其说是“被”，不如说是主宾互换了一下罢了，你可以认为一个有向图，本来1->2，结果转了向，成2->1了
+
+喝dunie，“喝我的水”：dunie mor-h risk-t.
+给muten，如“给你我的书”，这里给你是核心，我的书是附加的，所以：muten teg-t legan mor-h shupen-t.
+是，为 denish，“我是汤姆”：Mor denish Tom-t.
+喜欢mush，“我喜欢喝水”，Mor mush fin-t dunie-t risk-t.
+带drak，“我带女朋友回家了”假设带女朋友更重要则：Mor drak waltid-t wolp seot-t legan ver van(去)-t srikts-t.
+知道scrit，“我知道你吃了”假设你吃了是重要的，则：Teg opin kanes-t legan mor scrit-t.，或者说：Mor scrit fin-t teg opin-t kanes-t. 二者翻译为中文是等价的，只是突出点不同罢了。
+学习spern “学习做某事”：spern fin-t do-t sth-t
+使役动词exprot“sb1使sb2 v.”，假设做某事是突出，那么是Sb2 v legan sb1 exprot-t.或者说Sb1 exprot fin-t sb2 v-t
+借panae 从某人借某物panae sb-t legan sth-t
+借给brow 借给某人某物brow sb-t legan sth-t
+经历excape 经历了做某事excape fin-t do-t sth-t
+允许trank 允许某人做某事sb do legan trank-t
+从……出发，来自peolp，如“我从家到学校”：Mor van netule-t legan peolp srikts-t. 和“我来自俄罗斯。”：Mor peolp Lusya-t.
+准备dakie 准备做某事dakie fin-t do-t sth-t
+开始smaple 开始做某事smaple fin-t do-t sth-t
+假装liken 假装做某事liken fin-t do-t sth-t
+做fac 做某事fac fin-t do-t sth-t
+变成，成为……的状态kearul 比如“我成为老师”：Mor kearul rhisk-t wolp instru-t，“成为昨日的明天”：Kearul ver wacter sriplt-h wacter sriplt-t.，这里就可以体现出“adv、adj优先修饰其右边的单词”，ver修饰了wacter而不是kearul，以及我们可以改写那个句子为：Kearul wacter sriplt-t ver wacter sriplt-h，ver wacter sriplt-h是形容词性的，修饰了最近的sriplt-t，这里不是右边，但是因为没有了，所以得修饰左边的
+完成，……了opin 完成某事，做了某事opin fin-t do-t sth-t，如吃过了：opin fin-t kanes-t
+等待bfiop 等待做某事bfiop fin-t do-t sth-t
+怎么样做某事 v fin-t do-t sth-t
+
+疑问句
+一般疑问句，对对方提问其是否存在某一动作
+结构：主语+动词+宾语？
+特殊疑问句，将某个东西等量代换为代词去提问
+原句：Dy dunie risk-t.
+一般疑问句：Dy dunie risk-t?
+特殊疑问句：Dy dunie chiet-t?（这里问的是你喝的啥，还可以把dy替换为meap问谁喝的）
+关于“某人/某物怎样”，我们可以直接用Sb/sth adj.表示，或者是Adj sb/sth.，前者突出的是名词，后者突出的是状态。
+不过，如果是“某人/某事是什么”就不能了，而是Sb/sth denish sth-t.
+
+其它
+关于ver toulp：可以指睡着，也可以指“沉醉享乐而看不清现实”
+关于ver kanst：坠机，或者“陨落”，如“苏维埃陨落了”：Soviet ver kanst.
+关于ver mlonu：枯萎，或者“衰败”
+关于职业表示，此处举例子说明：
+rhisk wolp chuta-t lataz-t
+职业具有写字的属性，很明显是书法家
+rhisk wolp dukecmach-t
+职业具有数学的属性，即数学家
+注意，如果你强调的是“干这个的人”，你使用的时候可以直接使用rhisk wolp...，不用再变为peakle wolp rhisk-t wolp ...，如“我的物理老师”就是mor-h rhisk wolp instru-t feshlys-t
+但如果你强调是“职业”，如“你的职业”就是：teg-h rhisk
+即：当不加wolp时，那么是“职业”，如果有，那就是“干……的人”
+
+关于所谓的特殊动词用法：
+pro: Mor spern legan pro-t mor-h reakao-t.
+我学习是为了我自己
+rensult: Mor toulp legan rensult-t labor-t.
+我醒，在我工作时
+cealie: Mor kep bel cealie teg-t
+我比你更漂亮
+acolid: Mor pert am kach peakle-t legan acolid-t teg-t.
+我不爱任何人，除了你
+inpore: Legan inpore-t dukecmach-t mor spern fashlys-t.
+除了数学，我还学物理
+befo: Teg legan befo-t chiet-t fac nute-t?
+你怎么做的那件事？
+
+避雷区
+对于ver和pert
+pert表示的是否定，如果修饰物是x，那么其表示的是[-x, x)
+ver表示的反义，如果修饰物是x，那么其表示的是-x这个点
+
+虽然我常用v legan ...结构，但其实这样也行：
+Teg legan shupen-t muten mor-t.
+这里不会，也不能被理解为legan的提取是后面整个句子，原因如下：
+1. legan转换后是adv，n adv语法错误
+2. 如果提取是句子，那么应该是legan shupen muten-t mor-t
+所以必须是legan shupen-t修饰muten，其它功能算子亦是如此
+
+有些人可能想用n wolp...wolp...wolp...并列来修饰n，但如果wolp后面跟的是名词，那么只是无限嵌套，如果你想要并列，你可以：n wolp n-t, n-t, nol n-t，后面的视作一个集合，名词性来修饰n
+
+在n adj v中，虽然v也可以是名词，但是我们不允许n n，所以adj只能修饰n，而n v adj同理，没错，跨了一个单词也能
+
+另外，我需要明确，我们在之前对修饰序的距离描述，都是对“对象”，而不是只那一个单词，比如：
+n v adj1 adj2 adj3 n-t
+这里adj1到n的距离是2，到n-t的距离是3，应该选n啊？不不不，如果把adj2 adj3 n-t视作一个对象，那么adj1到这个对象只有1的距离，所以还是修饰n-t
+
+之前只是提了一嘴-t可以转“'”的事，现在正式用一下
+Chunes-lesy mor ruop moler'.
+然后我（就要）解决问题。
+Mor snap apel wolp mor suam' capl'.
+我得到了一个我想要的东西。
+Inpore fin' dy sank fac' , tome denish leatin peakle'.
+除了他能做，也存在别人。
+
+我们之前有了一个句型比如n-t n v的，我们接下来和下面的“你给我本书”一起说：
+对于“你给我本书”有以下句子，都是合法的：
+1. Teg muten mor-t legan shupen-t.
+2. Teg muten legan shupen-t mor-t.
+3. Teg legan shupen-t muten mor-t.
+4. Legan shupen-t teg muten mor-t.
+句型变换（此处先把legan放到后面）：
+1. Mor-t muten teg legan shupen-t.
+2. Teg mor-t muten legan shupen-t.
+3. Mor-t teg muten legan shupen-t.
+4. Muten teg mor-t legan shupen-t.
+5. Muten mor-t teg legan shupen-t.
+总共是(5+1)=6种句型*4种修饰语不同位置=24种，单单是对“你给我本书”这个句子
+不过，我很常用n v n-t句型，所以你看见的都是n v n-t，但是要记住另外5种也是可以的
+接下来炫耀我的数学能力：
+假设legan里面放的是个n v n-t句型，那么单单里面就是个6个，即24*6=144种
+再放一个adv，有8个可以放的，即144*8
+再放2个，那么就是144*8*9*10=144*A(10,3)=103680≈10万种。
+
+随笔
+Peakle nol peakle-h mearul-nes, germ denish wipeal-t.
+人与人之间，只存在利益。
+Mor pens kuple mor denish.
+我思故我在
+Mor pens legan denish-t.
+这里体现的是意识为先，但是中文无法翻译这句话
+Kach capl denish -t.
+万物皆为（虚无）
+没错，就算后面宾语是空，那么也得给我老老实实加宾格。
+当然了，你也可以用Kach capl denish ver denish-t. 但是少了原本意味。
+Murenil ethean-t oper ver toch kach capl-t.
+征服世界或者一无所有。
+超繁随笔：Rilght fin-t brow meap legan bel viegh wolp apelperuch-t shat-t gomenia-t mor-t di oy , di cuam-lesy ver mush nute peakle-t.
+首先呢，我们知道fin及后面的fin领土是oy的宾格，那么调换一下，就是di oy fin-t +...即“她听见某事”，然后我们分析fin的成分：
+brow meap legan bel viegh wolp apelperuch' shat' gomenia' mor' 
+首先，我们发现brow是v，那么还剩n, n-t，我们发现meap是一个没有修饰语也不是宾格的单词，那么主语我们找到了，原式变为meap brow ...即“谁借给xxleganxx”，那么我们找找legan的内容，adj(bel)+adj(viegh)+adj(wolp...)，而wolp后面取一个正确的句子是apelperuch' shat'，也就是说这个gomenia'像钢，这些都是形容词，总结下来就是legan gomenia'，也就是说meap brow sb-t legan gomenia'，最后是mor'，即最后的结果是“谁给我一个漂亮又重如钢的钢笔”，总的来说是：
+“她听见谁给我一个漂亮又重如钢的钢笔，她可能会讨厌那个人。”
+
